@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.toll.management.controller.MainController">
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Button text="Stations" onAction="#handleStationsButton" />
+            <Button text="Vehicles" onAction="#handleVehiclesButton" />
+            <Button text="Register Passage" onAction="#handlePassageButton" />
+        </HBox>
+    </top>
+    <center>
+        <VBox fx:id="contentArea" spacing="10" style="-fx-padding: 10;" />
+    </center>
+    <bottom>
+        <Label fx:id="statusLabel" style="-fx-padding: 10;" text="Welcome to the Toll Management System!"/>
+    </bottom>
+</BorderPane>

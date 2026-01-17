@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.toll.management.controller.PassageController" spacing="10" style="-fx-padding: 10;">
+    <Label text="Register Passage" style="-fx-font-size: 18px;"/>
+    <HBox spacing="10">
+        <ComboBox fx:id="vehicleComboBox" promptText="Select Vehicle"/>
+        <ComboBox fx:id="stationComboBox" promptText="Select Station"/>
+        <Button text="Register Passage" onAction="#registerPassage"/>
+    </HBox>
+    <Label fx:id="feeLabel" text="Fee: "/>
+    <TableView fx:id="passageTable">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID"/>
+            <TableColumn fx:id="vehicleColumn" text="Vehicle"/>
+            <TableColumn fx:id="stationColumn" text="Station"/>
+            <TableColumn fx:id="timeColumn" text="Time"/>
+            <TableColumn fx:id="feeColumn" text="Fee"/>
+        </columns>
+    </TableView>
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.toll.management.controller.VehicleController" spacing="10" style="-fx-padding: 10;">
+    <Label text="Manage Vehicles" style="-fx-font-size: 18px;"/>
+    <HBox spacing="10">
+        <TextField fx:id="licensePlateField" promptText="License Plate"/>
+        <ComboBox fx:id="typeComboBox" promptText="Vehicle Type"/>
+        <TextField fx:id="brandField" promptText="Brand"/>
+        <Button text="Add Vehicle" onAction="#addVehicle"/>
+    </HBox>
+    <TableView fx:id="vehicleTable">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID"/>
+            <TableColumn fx:id="licensePlateColumn" text="License Plate"/>
+            <TableColumn fx:id="typeColumn" text="Type"/>
+            <TableColumn fx:id="brandColumn" text="Brand"/>
+        </columns>
+    </TableView>
+</VBox>
